@@ -106,19 +106,6 @@
       "fork": false
     },
     {
-      "name": "SixtySecondsAssistant",
-      "html_url": "https://github.com/LonzilFox/SixtySecondsAssistant",
-      "description": "",
-      "topics": [
-        "category-game"
-      ],
-      "language": "C#",
-      "stargazers_count": 0,
-      "updated_at": "2026-10-11T13:40:06Z",
-      "archived": false,
-      "fork": false
-    },
-    {
       "name": "SlimeLounge",
       "html_url": "https://github.com/LonzilFox/SlimeLounge",
       "description": "",
