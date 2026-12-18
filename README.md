@@ -30,18 +30,15 @@ Personal portfolio and public project archive for **LonzilFox / Tiasmi**.
 
 - **[PixeloramaPixelTool](https://github.com/LonzilFox/PixeloramaPixelTool)** — Source repository
 
-#### 05 // TOOL (6)
+#### 05 // TOOL (7)
 
 - **[GitHubCodeCounter](https://github.com/LonzilFox/GitHubCodeCounter)** — Source repository
 - **[OCRCaptureTool](https://github.com/LonzilFox/OCRCaptureTool)** — Source repository
+- **[PonyBell_Edge](https://github.com/LonzilFox/PonyBell_Edge)** — Source repository
 - **[QuestionOCRMobile](https://github.com/LonzilFox/QuestionOCRMobile)** — Source repository
 - **[TextSplitter](https://github.com/LonzilFox/TextSplitter)** — Source repository
 - **[WebsiteViewer](https://github.com/LonzilFox/WebsiteViewer)** — Source repository
 - **[WeLinkMessageExporter](https://github.com/LonzilFox/WeLinkMessageExporter)** — Source repository
-
-#### 06 // Unclassified (1)
-
-- **[PonyBell_Edge](https://github.com/LonzilFox/PonyBell_Edge)** — Source repository
 
 <!-- AUTO-PROJECTS:END -->
 
