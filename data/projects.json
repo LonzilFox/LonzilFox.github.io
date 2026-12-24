@@ -15,19 +15,6 @@
       "fork": false
     },
     {
-      "name": "DL1TaskAssistant",
-      "html_url": "https://github.com/LonzilFox/DL1TaskAssistant",
-      "description": "",
-      "topics": [
-        "category-game"
-      ],
-      "language": "C#",
-      "stargazers_count": 0,
-      "updated_at": "2026-10-11T19:13:59Z",
-      "archived": false,
-      "fork": false
-    },
-    {
       "name": "GitHubCodeCounter",
       "html_url": "https://github.com/LonzilFox/GitHubCodeCounter",
       "description": "",
